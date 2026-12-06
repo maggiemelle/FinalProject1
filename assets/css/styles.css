@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lucida Sans', sans-serif;
+    font-size: 30px;
+    line-height: 1.7;
+    color: white;
+
+    background: black url("../img/ocean.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: min(90%, 1100px);
+    margin-inline: auto;
+}
+
+header {
+    width: 100%;
+}
+
+.header-content {
+    width: 90%;
+    margin: 0 auto;
+}
+
+main {
+    width: 100%;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-inline: auto;
+}
+
+.instructions {
+    font-family: Impact, Haettenschweiler, sans-serif;
+    font-size: 18px;
+    color: lightblue;
+    text-align: center;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+.instructions a {
+    color: lightblue;
+    text-decoration: none;
+}
+
+.instructions a:hover {
+    text-decoration: underline;
+}
+
+.spacer {
+    height: 200px;
+}
+
+.deepocean {
+    height: 5000px;
+}
+
+.hover-swap .top-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    z-index: 10;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.hover-swap:hover .base-img {
+    opacity: 0;
+}
+
+.hover-swap:hover .top-img {
+    opacity: 1;
+}
+
+#play-btn {
+  background-color: #47eaff;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 25px;
+  padding: 12px 24px;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-left: 550px;
+  margin-right: auto;
+}
+
+#play-btn:hover {
+  background-color: #073e42;
+}
+
+#play-btn:active {
+  transform: scale(0.96);
+}
+
+
+@media (min-width: 600px) {
+
+    body {
+        font-size: 20px;
+    }
+
+    section {
+        margin-bottom: 5rem;
+    }
+    .instructions {
+        font-size: 28px;
+        margin: 60px auto;
+    }
+
+    .next-page {
+        text-align: right;
+    }
+
+    .hover-swap {
+        width: 100%;
+        max-width: 350px;
+        margin: 30px auto;
+    }
+
+    .deepocean {
+        height: 2000px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+
+    body {
+        font-size: 30px;
+    }
+
+    .container {
+        width: 85%;
+    }
+
+    .instructions {
+        font-size: 40px;
+    }
+
+    .hover-swap {
+        max-width: 600px;
+    }
+
+}
+
